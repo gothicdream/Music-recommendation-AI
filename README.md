@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Music Recommendation AI — Emotion-aware music discovery" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:4338CA,100:06B6D4&height=230&section=header&text=Music%20Recommendation%20AI&fontSize=39&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Emotion-Aware%20Music%20Discovery%20%7C%20Generative%20AI&descSize=16&descAlignY=59" />
 
-# 🎧 Music Recommendation AI
+# 🎧 Music Recommendation
 
 **Feel the mood. Discover the music. Create the lyrics.**
 
